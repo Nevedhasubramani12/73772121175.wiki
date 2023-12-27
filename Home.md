@@ -15,4 +15,14 @@ Welcome to the 73772121175 wiki!
 ## 3.Jenkins
 ### To download and install jenkins
 ![VirtualBox_ubuntu_23_12_2023_16_39_21](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/e72e31d8-c2e8-4163-8700-399a8f71298d)
-### 
+### user name password with Jenkins
+![VirtualBox_ubuntu_27_12_2023_11_23_09](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/fe55811e-5df9-4c12-b89e-d721bc2bbd4f)
+### Jenkin freestyle project
+![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/20d0d91c-9a96-492b-9ec7-12bb30c91d50)
+### Console output:
+![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/d99c8e74-a562-4463-8490-149c47f5a282)
+## 4.To create react app
+### creating basic react app
+![VirtualBox_ubuntu_23_12_2023_18_08_45](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/33172e13-14f9-4d12-90b9-d1f28c7d0cc5)
+
+
