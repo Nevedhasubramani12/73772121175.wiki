@@ -70,7 +70,7 @@ Welcome to the 73772121175 wiki!
 ## 5.Poster Designing
 ![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/3c4afc88-aa61-4fea-a55d-475919575934)
 ## 6.Case studies of Successful Devops implements:
-https://docs.google.com/presentation/d/1YbGWSKHigShnP3noIVSDHs9mOPOQO23u/edit?usp=drive_link&ouid=107895647132417235614&rtpof=true&sd=true
+
 ### 7.Linked in post
 https://www.linkedin.com/posts/nevedha-subramani-1432a9292_hello-everyone-this-is-nevedha-s-i-think-activity-7145774361856073728-rEhb?utm_source=share&utm_medium=member_desktop
 ### 8.Dev Post
