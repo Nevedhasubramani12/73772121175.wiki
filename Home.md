@@ -58,5 +58,9 @@ Welcome to the 73772121175 wiki!
 ![VirtualBox_ubuntu_27_12_2023_09_27_58](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/be17a54d-9c74-4593-9115-1336f733fdf5)
 ## 5.Poster Designing
 ![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/3c4afc88-aa61-4fea-a55d-475919575934)
-
+## 6.Case studies of Successful Devops implements:
+https://docs.google.com/presentation/d/1YbGWSKHigShnP3noIVSDHs9mOPOQO23u/edit?usp=drive_link&ouid=107895647132417235614&rtpof=true&sd=true
+### 7.Linked in post
+### 8.Dev Post
+https://dev.to/nevedhasubramani12/awx-3e0k
 
