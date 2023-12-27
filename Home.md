@@ -12,6 +12,10 @@ Welcome to the 73772121175 wiki!
 ![VirtualBox_ubuntu_23_12_2023_16_38_51](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/2bc559e9-bd28-469b-9dfe-19441a8b78c9)
 ### To create github account
 ![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/941bfabb-d711-4acf-848a-f805e75ab650)
+### creatting file
+![VirtualBox_ubuntu_27_12_2023_19_31_56](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/874f877f-0378-4060-956e-4da329369b46)
+### pushing the file into remote app
+![VirtualBox_ubuntu_27_12_2023_18_49_39](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/a6049fd3-28ac-49c0-bfe1-594140828632)
 ## 3.Jenkins
 ### To download and install jenkins
 ![VirtualBox_ubuntu_23_12_2023_16_39_21](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/e72e31d8-c2e8-4163-8700-399a8f71298d)
@@ -24,7 +28,14 @@ Welcome to the 73772121175 wiki!
 ## 4.To create react app
 ### creating basic react app
 ![VirtualBox_ubuntu_23_12_2023_18_08_45](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/33172e13-14f9-4d12-90b9-d1f28c7d0cc5)
-
+### Editing app to display it with name and other details
+![VirtualBox_ubuntu_27_12_2023_18_16_55](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/f29fa9c5-25ec-45a4-b261-5fee25fd68e5)
+## 5.Deploying app via jenkins
+###Free style job in jenkins
+![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/b074c906-a122-405a-b503-63e9465f6bd2)
+### Console output:
+![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/c6d2adb7-b66d-4ac6-876a-a5ddf7803564)
+ 
 # ASSIGNMENT 2
 ## 1.Ansible
 ### To download and install ansible
