@@ -10,4 +10,9 @@ Welcome to the 73772121175 wiki!
 ## 2.Git+Github
 ### To install git in ubuntu
 ![VirtualBox_ubuntu_23_12_2023_16_38_51](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/2bc559e9-bd28-469b-9dfe-19441a8b78c9)
-
+### To create github account
+![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/941bfabb-d711-4acf-848a-f805e75ab650)
+## 3.Jenkins
+### To download and install jenkins
+![VirtualBox_ubuntu_23_12_2023_16_39_21](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/e72e31d8-c2e8-4163-8700-399a8f71298d)
+### 
