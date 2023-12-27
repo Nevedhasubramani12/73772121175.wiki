@@ -40,7 +40,7 @@ Welcome to the 73772121175 wiki!
 ## 1.Ansible
 ### To download and install ansible
 ![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/5932bdcd-d3da-45f7-8504-4f79afdd6c13)
-##2.Docker
+## 2.Docker
 ### To download docker in ubuntu
  ![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/ec89b1a8-7437-4042-be0f-c42b84044198)
 ### To create docker account
@@ -72,6 +72,7 @@ Welcome to the 73772121175 wiki!
 ## 6.Case studies of Successful Devops implements:
 https://docs.google.com/presentation/d/1YbGWSKHigShnP3noIVSDHs9mOPOQO23u/edit?usp=drive_link&ouid=107895647132417235614&rtpof=true&sd=true
 ### 7.Linked in post
+https://www.linkedin.com/posts/nevedha-subramani-1432a9292_hello-everyone-this-is-nevedha-s-i-think-activity-7145774361856073728-rEhb?utm_source=share&utm_medium=member_desktop
 ### 8.Dev Post
 https://dev.to/nevedhasubramani12/awx-3e0k
 
