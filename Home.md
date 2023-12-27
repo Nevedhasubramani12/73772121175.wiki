@@ -31,8 +31,8 @@ Welcome to the 73772121175 wiki!
 ### Editing app to display it with name and other details
 ![VirtualBox_ubuntu_27_12_2023_18_16_55](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/f29fa9c5-25ec-45a4-b261-5fee25fd68e5)
 ## 5.Deploying app via jenkins
-###Free style job in jenkins
-![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/b074c906-a122-405a-b503-63e9465f6bd2)
+### Freestyle project in name of register number:
+![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/dbc9ce8f-db0c-40ff-88b4-10ad244d591d)
 ### Console output:
 ![image](https://github.com/Nevedhasubramani12/73772121175/assets/154915117/c6d2adb7-b66d-4ac6-876a-a5ddf7803564)
  
